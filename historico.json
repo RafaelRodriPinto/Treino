@@ -1,6 +1,221 @@
 {
   "treinos": [
     {
+      "tipo": "D",
+      "plano": "novo",
+      "planoId": "2026-11-16",
+      "data": "Fri Nov 27 2026",
+      "dataStr": "27/11/26",
+      "inicio": 1795777571411,
+      "fim": 1795790157013,
+      "exNames": [
+        "Esteira (aquecimento)",
+        "Desenvolvimento Arnold",
+        "Posterior de ombro cross unilateral",
+        "Elevação frontal no cross com barra",
+        "Hack invertido articulado",
+        "Panturrilha no hack",
+        "Cadeira abdutora",
+        "Cadeira flexora unilateral",
+        "Levantamento terra",
+        "Esteira (finalização)"
+      ],
+      "series": [
+        [],
+        [
+          {
+            "peso": 14,
+            "reps": 10,
+            "tempo": 50
+          },
+          {
+            "peso": 14,
+            "reps": 10,
+            "tempo": 51
+          },
+          {
+            "peso": 14,
+            "reps": 10,
+            "tempo": 51
+          },
+          {
+            "peso": 14,
+            "reps": 10,
+            "tempo": 49
+          }
+        ],
+        [
+          {
+            "peso": 5,
+            "reps": 10,
+            "tempo": 81
+          },
+          {
+            "peso": 5,
+            "reps": 10,
+            "tempo": 79
+          },
+          {
+            "peso": 5,
+            "reps": 10,
+            "tempo": 79
+          },
+          {
+            "peso": 5,
+            "reps": 10,
+            "tempo": 68
+          }
+        ],
+        [
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 56
+          },
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 52
+          },
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 46
+          },
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 41
+          }
+        ],
+        [
+          {
+            "peso": 25,
+            "reps": 12,
+            "tempo": 77
+          },
+          {
+            "peso": 25,
+            "reps": 12,
+            "tempo": 72
+          },
+          {
+            "peso": 25,
+            "reps": 12,
+            "tempo": 65
+          },
+          {
+            "peso": 25,
+            "reps": 12,
+            "tempo": 71
+          }
+        ],
+        [
+          {
+            "peso": 35,
+            "reps": 12,
+            "tempo": 90
+          },
+          {
+            "peso": 35,
+            "reps": 12,
+            "tempo": 59
+          },
+          {
+            "peso": 35,
+            "reps": 12,
+            "tempo": 44
+          },
+          {
+            "peso": 35,
+            "reps": 12,
+            "tempo": 44
+          }
+        ],
+        [
+          {
+            "peso": 59,
+            "reps": 12,
+            "tempo": 1
+          },
+          {
+            "peso": 59,
+            "reps": 12,
+            "tempo": 38
+          },
+          {
+            "peso": 59,
+            "reps": 12,
+            "tempo": 36
+          },
+          {
+            "peso": 59,
+            "reps": 12,
+            "tempo": 40
+          }
+        ],
+        [
+          {
+            "peso": 25,
+            "reps": 10,
+            "peso2": 45,
+            "reps2": 12,
+            "tempo": 34
+          },
+          {
+            "peso": 25,
+            "reps": 10,
+            "peso2": 45,
+            "reps2": 12,
+            "tempo": 108
+          },
+          {
+            "peso": 25,
+            "reps": 10,
+            "peso2": 45,
+            "reps2": 12,
+            "tempo": 105
+          },
+          {
+            "peso": 25,
+            "reps": 10,
+            "peso2": 45,
+            "reps2": 12,
+            "tempo": 92
+          }
+        ],
+        [
+          {
+            "peso": 10,
+            "reps": 12,
+            "tempo": 114
+          },
+          null,
+          null,
+          null
+        ],
+        []
+      ],
+      "pulados": [
+        8
+      ],
+      "esteiraLog": [
+        {
+          "tipo": "esteira_inicio",
+          "status": "concluida",
+          "duracaoMeta": 600,
+          "duracaoFeita": 600
+        },
+        {
+          "tipo": "esteira_fim",
+          "status": "concluida",
+          "duracaoMeta": 1200,
+          "duracaoFeita": 1200
+        }
+      ],
+      "kcal": 1364
+    },
+    {
       "tipo": "C",
       "plano": "novo",
       "planoId": "2026-11-16",
@@ -22954,149 +23169,6 @@
         11
       ],
       "plano": "antigo"
-    },
-    {
-      "tipo": "C",
-      "data": "Thu Apr 30 2026",
-      "dataStr": "30/04/26",
-      "inicio": 1777547878638,
-      "fim": 1777552658242,
-      "exNames": [
-        "Esteira (aquecimento)",
-        "Abdução de Ombros c/ HBC",
-        "Flexão de Ombros c/ HBC",
-        "Desenvolvimento Máquina (neutro)",
-        "Desenvolvimento Arnold c/ HBC",
-        "Remada Alta (polia baixa)",
-        "Encolhimento Ombro c/ HBC",
-        "Abdominal Infra (solo)",
-        "Esteira (finalização)"
-      ],
-      "series": [
-        [],
-        [
-          {
-            "peso": 7,
-            "reps": 10,
-            "tempo": 97
-          },
-          {
-            "peso": 8,
-            "reps": 10,
-            "tempo": 46
-          },
-          {
-            "peso": 8,
-            "reps": 10,
-            "tempo": 105
-          }
-        ],
-        [
-          {
-            "peso": 10,
-            "reps": 12,
-            "tempo": 46
-          },
-          {
-            "peso": 10,
-            "reps": 12,
-            "tempo": 46
-          },
-          {
-            "peso": 10,
-            "reps": 12,
-            "tempo": 45
-          }
-        ],
-        [
-          {
-            "peso": 39,
-            "reps": 12,
-            "tempo": 42
-          },
-          {
-            "peso": 39,
-            "reps": 12,
-            "tempo": 41
-          },
-          {
-            "peso": 39,
-            "reps": 12,
-            "tempo": 37
-          }
-        ],
-        [
-          {
-            "peso": 8,
-            "reps": 12,
-            "tempo": 50
-          },
-          {
-            "peso": 8,
-            "reps": 12,
-            "tempo": 48
-          },
-          {
-            "peso": 8,
-            "reps": 12,
-            "tempo": 62
-          }
-        ],
-        [
-          {
-            "peso": 10,
-            "reps": 10,
-            "tempo": 51
-          },
-          {
-            "peso": 10,
-            "reps": 12,
-            "tempo": 57
-          },
-          {
-            "peso": 10,
-            "reps": 12,
-            "tempo": 63
-          }
-        ],
-        [
-          {
-            "peso": 22,
-            "reps": 15,
-            "tempo": 46
-          },
-          {
-            "peso": 22,
-            "reps": 15,
-            "tempo": 51
-          },
-          {
-            "peso": 22,
-            "reps": 15,
-            "tempo": 57
-          }
-        ],
-        [
-          {
-            "peso": 0,
-            "reps": 15,
-            "tempo": 5
-          },
-          {
-            "peso": 0,
-            "reps": 15,
-            "tempo": 65
-          },
-          {
-            "peso": 0,
-            "reps": 15,
-            "tempo": 127
-          }
-        ],
-        []
-      ],
-      "pulados": [],
-      "plano": "antigo"
     }
   ],
   "peso": [
@@ -23115,11 +23187,11 @@
     }
   ],
   "hidratacao": {
-    "data": "Fri Nov 27 2026",
+    "data": "Mon Nov 30 2026",
     "feitos": []
   },
   "suplementos": {
-    "data": "Fri Nov 27 2026",
+    "data": "Mon Nov 30 2026",
     "feitos": []
   },
   "avaliacoes": [
@@ -23251,6 +23323,15 @@
     }
   ],
   "resumosSemanais": [
+    {
+      "semId": "2026-S49",
+      "dataStr": "23/11 – 27/11/26",
+      "totalTreinos": 4,
+      "totalKcal": 3502,
+      "diffPeso": null,
+      "pesoFinal": null,
+      "ts": 1796036958100
+    },
     {
       "semId": "2026-S48",
       "dataStr": "16/11 – 20/11/26",
