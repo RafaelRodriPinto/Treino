@@ -23374,11 +23374,11 @@
     }
   ],
   "hidratacao": {
-    "data": "Fri Dec 11 2026",
+    "data": "Mon Dec 14 2026",
     "feitos": []
   },
   "suplementos": {
-    "data": "Fri Dec 11 2026",
+    "data": "Mon Dec 14 2026",
     "feitos": []
   },
   "avaliacoes": [
@@ -23510,6 +23510,15 @@
     }
   ],
   "resumosSemanais": [
+    {
+      "semId": "2026-S51",
+      "dataStr": "07/12 – 11/12/26",
+      "totalTreinos": 4,
+      "totalKcal": 2573,
+      "diffPeso": null,
+      "pesoFinal": null,
+      "ts": 1797250822081
+    },
     {
       "semId": "2026-S50",
       "dataStr": "30/11 – 04/12/26",
