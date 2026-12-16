@@ -1,6 +1,218 @@
 {
   "treinos": [
     {
+      "tipo": "B",
+      "plano": "novo",
+      "planoId": "2026-11-16",
+      "data": "Tue Dec 15 2026",
+      "dataStr": "15/12/26",
+      "inicio": 1797336091783,
+      "fim": 1797340838311,
+      "exNames": [
+        "Esteira (aquecimento)",
+        "Puxada articulada",
+        "Remada curvada máquina",
+        "Remada máquina aberta",
+        "Puxada barra romana",
+        "Bíceps martelo com rotação",
+        "Rosca bíceps barra W",
+        "Scott máquina",
+        "Abdominal canivete",
+        "Esteira (finalização)"
+      ],
+      "series": [
+        [],
+        [
+          {
+            "peso": 35,
+            "reps": 10,
+            "tempo": 40
+          },
+          {
+            "peso": 35,
+            "reps": 10,
+            "tempo": 38
+          },
+          {
+            "peso": 35,
+            "reps": 10,
+            "tempo": 40
+          },
+          {
+            "peso": 35,
+            "reps": 10,
+            "tempo": 39
+          }
+        ],
+        [
+          {
+            "peso": 15,
+            "reps": 10,
+            "tempo": 37
+          },
+          {
+            "peso": 15,
+            "reps": 10,
+            "tempo": 39
+          },
+          {
+            "peso": 15,
+            "reps": 10,
+            "tempo": 49
+          },
+          {
+            "peso": 15,
+            "reps": 10,
+            "tempo": 99
+          }
+        ],
+        [
+          {
+            "peso": 25,
+            "reps": 10,
+            "tempo": 45
+          },
+          {
+            "peso": 25,
+            "reps": 10,
+            "tempo": 39
+          },
+          {
+            "peso": 25,
+            "reps": 10,
+            "tempo": 46
+          },
+          {
+            "peso": 25,
+            "reps": 10,
+            "tempo": 40
+          }
+        ],
+        [
+          {
+            "peso": 52,
+            "reps": 10,
+            "tempo": 50
+          },
+          {
+            "peso": 52,
+            "reps": 8,
+            "tempo": 47
+          },
+          {
+            "peso": 52,
+            "reps": 6,
+            "tempo": 49
+          }
+        ],
+        [
+          {
+            "peso": 12,
+            "reps": 10,
+            "tempo": 49
+          },
+          {
+            "peso": 12,
+            "reps": 10,
+            "tempo": 44
+          },
+          {
+            "peso": 12,
+            "reps": 10,
+            "tempo": 45
+          },
+          {
+            "peso": 12,
+            "reps": 10,
+            "tempo": 46
+          }
+        ],
+        [
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 65
+          },
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 40
+          },
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 38
+          },
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 50
+          }
+        ],
+        [
+          {
+            "peso": 39,
+            "reps": 10,
+            "tempo": 42
+          },
+          {
+            "peso": 39,
+            "reps": 10,
+            "tempo": 45
+          },
+          {
+            "peso": 39,
+            "reps": 10,
+            "tempo": 41
+          },
+          {
+            "peso": 39,
+            "reps": 10,
+            "tempo": 125
+          }
+        ],
+        [
+          {
+            "peso": 0,
+            "reps": 15,
+            "tempo": 2
+          },
+          {
+            "peso": 0,
+            "reps": 15,
+            "tempo": 48
+          },
+          {
+            "peso": 0,
+            "reps": 15,
+            "tempo": 44
+          },
+          {
+            "peso": 0,
+            "reps": 15,
+            "tempo": 54
+          }
+        ],
+        []
+      ],
+      "pulados": [],
+      "esteiraLog": [
+        {
+          "tipo": "esteira_inicio",
+          "status": "concluida",
+          "duracaoMeta": 600,
+          "duracaoFeita": 600
+        },
+        {
+          "tipo": "esteira_fim",
+          "status": "pulada",
+          "duracaoMeta": 1200,
+          "duracaoFeita": 0
+        }
+      ],
+      "kcal": 546
+    },
+    {
       "tipo": "A",
       "plano": "novo",
       "planoId": "2026-11-16",
@@ -23276,185 +23488,6 @@
         []
       ],
       "pulados": []
-    },
-    {
-      "tipo": "D",
-      "plano": "antigo",
-      "data": "Wed May 20 2026",
-      "dataStr": "20/05/26",
-      "inicio": 1779275243614,
-      "fim": 1779280432842,
-      "exNames": [
-        "Esteira (aquecimento)",
-        "Elevação lateral",
-        "Elevação frontal anilha",
-        "Desenvolvimento c/ halter",
-        "Crucifixo invertido máquina",
-        "Bíceps concentrado",
-        "Bíceps martelo",
-        "Tríceps corda",
-        "Tríceps barra W",
-        "Prancha ventral",
-        "Esteira (finalização)"
-      ],
-      "series": [
-        [],
-        [
-          {
-            "peso": 8,
-            "reps": 12,
-            "tempo": 42
-          },
-          {
-            "peso": 8,
-            "reps": 12,
-            "tempo": 41
-          },
-          {
-            "peso": 8,
-            "reps": 12,
-            "tempo": 39
-          }
-        ],
-        [
-          {
-            "peso": 10,
-            "reps": 10,
-            "tempo": 42
-          },
-          {
-            "peso": 10,
-            "reps": 12,
-            "tempo": 43
-          },
-          {
-            "peso": 10,
-            "reps": 12,
-            "tempo": 51
-          }
-        ],
-        [
-          {
-            "peso": 8,
-            "reps": 12,
-            "tempo": 54
-          },
-          {
-            "peso": 8,
-            "reps": 12,
-            "tempo": 51
-          },
-          {
-            "peso": 8,
-            "reps": 12,
-            "tempo": 45
-          }
-        ],
-        [
-          {
-            "peso": 5,
-            "reps": 12,
-            "tempo": 65
-          },
-          {
-            "peso": 5,
-            "reps": 12,
-            "tempo": 49
-          },
-          {
-            "peso": 5,
-            "reps": 12,
-            "tempo": 52
-          }
-        ],
-        [
-          {
-            "peso": 32,
-            "reps": 12,
-            "tempo": 81
-          },
-          {
-            "peso": 32,
-            "reps": 10,
-            "tempo": 43
-          },
-          {
-            "peso": 39,
-            "reps": 10,
-            "tempo": 5
-          }
-        ],
-        [
-          {
-            "peso": 8,
-            "reps": 10,
-            "tempo": 46
-          },
-          {
-            "peso": 8,
-            "reps": 10,
-            "tempo": 45
-          },
-          {
-            "peso": 8,
-            "reps": 10,
-            "tempo": 45
-          }
-        ],
-        [
-          {
-            "peso": 15,
-            "reps": 12,
-            "tempo": 45
-          },
-          {
-            "peso": 25,
-            "reps": 12,
-            "tempo": 54
-          },
-          {
-            "peso": 25,
-            "reps": 12,
-            "tempo": 45
-          }
-        ],
-        [
-          {
-            "peso": 35,
-            "reps": 10,
-            "tempo": 59
-          },
-          {
-            "peso": 35,
-            "reps": 10,
-            "tempo": 39
-          },
-          {
-            "peso": 35,
-            "reps": 10,
-            "tempo": 44
-          }
-        ],
-        [
-          {
-            "peso": 0,
-            "reps": 30,
-            "tempo": 48
-          },
-          {
-            "peso": 0,
-            "reps": 30,
-            "tempo": 41
-          },
-          {
-            "peso": 0,
-            "reps": 30,
-            "tempo": 41
-          }
-        ],
-        []
-      ],
-      "pulados": []
     }
   ],
   "peso": [
@@ -23473,11 +23506,11 @@
     }
   ],
   "hidratacao": {
-    "data": "Tue Dec 15 2026",
+    "data": "Wed Dec 16 2026",
     "feitos": []
   },
   "suplementos": {
-    "data": "Tue Dec 15 2026",
+    "data": "Wed Dec 16 2026",
     "feitos": []
   },
   "avaliacoes": [
