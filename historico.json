@@ -1,6 +1,218 @@
 {
   "treinos": [
     {
+      "tipo": "A",
+      "plano": "novo",
+      "planoId": "2026-11-16",
+      "data": "Fri Dec 18 2026",
+      "dataStr": "18/12/26",
+      "inicio": 1797595477793,
+      "fim": 1797601345950,
+      "exNames": [
+        "Esteira (aquecimento)",
+        "Supino inclinado",
+        "Supino medial anilha",
+        "Crucifixo cross polia baixa",
+        "Pullover",
+        "Tríceps barra W",
+        "Tríceps coice unilateral no cross",
+        "Tríceps testa cross polia alta",
+        "Abdominal remador",
+        "Esteira (finalização)"
+      ],
+      "series": [
+        [],
+        [
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 69
+          },
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 55
+          },
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 57
+          },
+          {
+            "peso": 20,
+            "reps": 10,
+            "tempo": 47
+          }
+        ],
+        [
+          {
+            "peso": 18,
+            "reps": 10,
+            "tempo": 49
+          },
+          {
+            "peso": 18,
+            "reps": 10,
+            "tempo": 48
+          },
+          {
+            "peso": 18,
+            "reps": 10,
+            "tempo": 48
+          },
+          {
+            "peso": 18,
+            "reps": 10,
+            "tempo": 52
+          }
+        ],
+        [
+          {
+            "peso": 10,
+            "reps": 10,
+            "tempo": 90
+          },
+          {
+            "peso": 10,
+            "reps": 10,
+            "tempo": 53
+          },
+          {
+            "peso": 10,
+            "reps": 10,
+            "tempo": 75
+          }
+        ],
+        [
+          {
+            "peso": 22,
+            "reps": 10,
+            "tempo": 75
+          },
+          {
+            "peso": 22,
+            "reps": 10,
+            "tempo": 70
+          },
+          {
+            "peso": 22,
+            "reps": 10,
+            "tempo": 68
+          },
+          {
+            "peso": 22,
+            "reps": 10,
+            "tempo": 94
+          }
+        ],
+        [
+          {
+            "peso": 45,
+            "reps": 10,
+            "tempo": 35
+          },
+          {
+            "peso": 45,
+            "reps": 10,
+            "tempo": 44
+          },
+          {
+            "peso": 45,
+            "reps": 10,
+            "tempo": 36
+          },
+          {
+            "peso": 45,
+            "reps": 10,
+            "tempo": 86
+          }
+        ],
+        [
+          {
+            "peso": 5,
+            "reps": 10,
+            "tempo": 1
+          },
+          {
+            "peso": 5,
+            "reps": 10,
+            "tempo": 83
+          },
+          {
+            "peso": 5,
+            "reps": 10,
+            "tempo": 58
+          },
+          {
+            "peso": 5,
+            "reps": 10,
+            "tempo": 61
+          }
+        ],
+        [
+          {
+            "peso": 35,
+            "reps": 10,
+            "tempo": 55
+          },
+          {
+            "peso": 40,
+            "reps": 10,
+            "tempo": 47
+          },
+          {
+            "peso": 40,
+            "reps": 10,
+            "tempo": 40
+          },
+          {
+            "peso": 40,
+            "reps": 10,
+            "tempo": 51
+          }
+        ],
+        [
+          {
+            "peso": 0,
+            "reps": 15,
+            "tempo": 53
+          },
+          {
+            "peso": 0,
+            "reps": 20,
+            "tempo": 60
+          },
+          {
+            "peso": 0,
+            "reps": 20,
+            "tempo": 52
+          },
+          {
+            "peso": 0,
+            "reps": 20,
+            "tempo": 57
+          }
+        ],
+        []
+      ],
+      "pulados": [],
+      "esteiraLog": [
+        {
+          "tipo": "esteira_inicio",
+          "status": "concluida",
+          "duracaoMeta": 600,
+          "duracaoFeita": 600
+        },
+        {
+          "tipo": "esteira_fim",
+          "status": "pulada",
+          "duracaoMeta": 1200,
+          "duracaoFeita": 0
+        }
+      ],
+      "kcal": 649
+    },
+    {
       "tipo": "D",
       "plano": "novo",
       "planoId": "2026-11-16",
@@ -23438,157 +23650,6 @@
         []
       ],
       "pulados": []
-    },
-    {
-      "tipo": "C",
-      "plano": "antigo",
-      "data": "Mon May 25 2026",
-      "dataStr": "25/05/26",
-      "inicio": 1779708146413,
-      "fim": 1779712883011,
-      "exNames": [
-        "Esteira (aquecimento)",
-        "Cadeira extensora",
-        "Leg press 45°",
-        "Hack articulado",
-        "Mesa flexora",
-        "Sky-flexão de joelho máquina",
-        "Agachamento sumô c/ halter",
-        "Cadeira abdutora",
-        "Cadeira adutora",
-        "Esteira (finalização)"
-      ],
-      "series": [
-        [],
-        [
-          {
-            "peso": 52,
-            "reps": 12,
-            "tempo": 22
-          },
-          {
-            "peso": 52,
-            "reps": 12,
-            "tempo": 40
-          },
-          {
-            "peso": 52,
-            "reps": 12,
-            "tempo": 49
-          }
-        ],
-        [
-          {
-            "peso": 40,
-            "reps": 12,
-            "tempo": 62
-          },
-          {
-            "peso": 40,
-            "reps": 12,
-            "tempo": 56
-          },
-          {
-            "peso": 40,
-            "reps": 12,
-            "tempo": 52
-          }
-        ],
-        [
-          {
-            "peso": 20,
-            "reps": 10,
-            "tempo": 37
-          },
-          {
-            "peso": 20,
-            "reps": 10,
-            "tempo": 63
-          },
-          {
-            "peso": 20,
-            "reps": 10,
-            "tempo": 103
-          }
-        ],
-        [
-          {
-            "peso": 52,
-            "reps": 12,
-            "tempo": 39
-          },
-          {
-            "peso": 52,
-            "reps": 12,
-            "tempo": 36
-          },
-          {
-            "peso": 52,
-            "reps": 12,
-            "tempo": 47
-          }
-        ],
-        [
-          {
-            "peso": 7,
-            "reps": 10,
-            "tempo": 72
-          },
-          {
-            "peso": 7,
-            "reps": 10,
-            "tempo": 74
-          },
-          {
-            "peso": 7,
-            "reps": 10,
-            "tempo": 65
-          }
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          {
-            "peso": 59,
-            "reps": 10,
-            "tempo": 31
-          },
-          {
-            "peso": 59,
-            "reps": 10,
-            "tempo": 25
-          },
-          {
-            "peso": 59,
-            "reps": 10,
-            "tempo": 27
-          }
-        ],
-        [
-          {
-            "peso": 59,
-            "reps": 15,
-            "tempo": 24
-          },
-          {
-            "peso": 59,
-            "reps": 15,
-            "tempo": 46
-          },
-          {
-            "peso": 59,
-            "reps": 15,
-            "tempo": 52
-          }
-        ],
-        []
-      ],
-      "pulados": [
-        6
-      ]
     }
   ],
   "peso": [
